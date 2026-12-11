@@ -1,0 +1,7 @@
+streamlit>=1.36
+pandas>=2.0
+pydeck>=0.8
+requests>=2.31
+pillow>=10.0
+numpy>=1.26
+tensorflow-cpu>=2.16
